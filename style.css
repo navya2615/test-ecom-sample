@@ -1,0 +1,110 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;  
+
+}
+
+
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px 20px 0px 0px;
+    background: #111;
+    color: #fff;
+    padding: 1rem 2rem ;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+
+}
+.logo{
+    font-size: 1.5rem ;
+    font-weight: bold;
+    color: #f87910;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 1.2rem;
+
+}
+
+.nav-links a{
+    text-decoration: none;
+    padding: 0.4rem 0.8rem ;
+    color: #fff;
+    border-radius: 4px;
+
+}
+.nav-links a:hover {
+    background:#f87910;
+    color: #111;
+}
+.nav-icons{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-top: 0.5rem;
+}
+footer{
+    background:black;
+    border-radius: 0px 0px 20px 20px;
+    color: #fff;
+}
+.box{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.Search-bar{
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: none;
+}
+.btn{
+    background: #f87910;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+.btn:hover{
+    background: #622c03; 
+}
+.shop{
+    height:50vh;
+    background:url("./shop.jpg") no-repeat center center/cover;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #fdfdfd;
+}
+.shopdiv{
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(20px);
+    padding: 30px;
+    border-radius: 20px;
+
+}
+.shopdiv:hover{
+    transform:translateY(-10px);
+    
+}
+.shopdiv h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+
+}
+.btn-shop{
+    font-size: 1rem;
+    padding: 20px;
+
+}
